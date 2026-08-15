@@ -5,15 +5,14 @@ validation report: **Pandas → PostgreSQL → SQL analysis → LangChain + LLM*
 
 ## Architecture
 
-​```mermaid
+```mermaid
 flowchart TD
     A["SECOM dataset<br/>1,567 records, 590 sensors"] --> B["Pandas cleaning<br/>Selects 15 most-correlated sensors"]
     B --> C["PostgreSQL (Neon)<br/>validation_results table"]
     C --> D["SQL analysis<br/>Failure rate, sensor averages"]
     D --> E["LangChain + Gemini<br/>Generates report from query results"]
     E --> F["Validation report<br/>Markdown file"]
-​```
-
+```
 ## Data
 
 Uses the [UCI SECOM dataset](https://archive.ics.uci.edu/dataset/179/secom) -
